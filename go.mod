@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/gen2brain/beeep v0.11.2
 	github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/oauth2 v0.37.0
 	google.golang.org/api v0.300.0
 )
